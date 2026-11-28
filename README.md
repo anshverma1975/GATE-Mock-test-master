@@ -116,7 +116,6 @@ The app creates an admin account on first start if none exists:
 - **Username:** `admin`
 - **Password:** `anshverma1975`
 
-> Change these credentials before deploying.
 
 ## Configuration
 
